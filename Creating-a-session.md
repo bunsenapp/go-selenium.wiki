@@ -8,8 +8,8 @@ Selenium has support for a large variety of browsers. Within go-selenium, these 
 
 **Chrome**
 
-goselenium.ChromeBrowser()
+`goselenium.ChromeBrowser()`
 
 **Firefox**
 
-goselenium.FirefoxBrowser()
+`goselenium.FirefoxBrowser()`
