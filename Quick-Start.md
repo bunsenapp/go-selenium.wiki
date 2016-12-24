@@ -1,5 +1,3 @@
-# Quick start
-
 Install the library by running the following command:
 
 `go get github.com/bunsenapp/go-selenium`
