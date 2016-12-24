@@ -5,3 +5,7 @@
 [Quick Start](https://github.com/BunsenApp/go-selenium/wiki/Quick-Start)
 
 [Licensing](https://github.com/BunsenApp/go-selenium/blob/master/LICENSE)
+
+# Sessions
+
+[Creating a session](https://github.com/BunsenApp/go-selenium/wiki/Creating-a-session)
