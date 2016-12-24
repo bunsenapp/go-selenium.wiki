@@ -4,6 +4,8 @@
 
 [Quick Start](https://github.com/BunsenApp/go-selenium/wiki/Quick-Start)
 
+[Error handling](https://github.com/BunsenApp/go-selenium/wiki/Error-handling)
+
 [Licensing](https://github.com/BunsenApp/go-selenium/blob/master/LICENSE)
 
 # Sessions
