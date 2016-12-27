@@ -1,4 +1,4 @@
-It is easy to get what URL a certain session is currently on, simply call the below method:
+Call the below method:
 
 `resp, err := driver.CurrentURL()`
 
