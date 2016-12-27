@@ -26,10 +26,4 @@ resp, err := driver.SetTimeout(SessionImplicitWaitTimeout(5)) // Sets the implic
 
 ***Response***
 
-If successful, the below struct will be returned for each of the SetTimeout calls.
-
-```
-type SetSessionTimeoutResponse struct {
-    State string
-}
-```
+If successful, the struct returned will be of the following type: https://godoc.org/github.com/BunsenApp/go-selenium#SetSessionTimeoutResponse
