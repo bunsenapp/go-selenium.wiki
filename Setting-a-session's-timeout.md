@@ -26,7 +26,7 @@ resp, err := driver.SetTimeout(SessionImplicitWaitTimeout(5)) // Sets the implic
 
 ***Response***
 
-The response returned from each of the calls will be the below struct:
+If successful, the below struct will be returned for each of the SetTimeout calls.
 
 ```
 type SetSessionTimeoutResponse struct {
