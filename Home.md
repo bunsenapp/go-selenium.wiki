@@ -21,3 +21,5 @@ This Wiki is also in an alpha state, meaning it may not contain the most up to d
 * [Getting the current URL](https://github.com/BunsenApp/go-selenium/wiki/Getting-the-current-URL)
 
 * [Go backwards](https://github.com/BunsenApp/go-selenium/wiki/Go-backwards)
+
+* [Go forwards](https://github.com/BunsenApp/go-selenium/wiki/Go-forwards)
