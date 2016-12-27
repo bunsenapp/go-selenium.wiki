@@ -1,4 +1,4 @@
-To go backward's in the browser's navigation history, call the following function:
+To go backwards in the browser's navigation history, call the following function:
 
 `resp, err := driver.Back()`
 
