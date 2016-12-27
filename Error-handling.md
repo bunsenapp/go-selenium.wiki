@@ -4,7 +4,9 @@ The go-selenium library is built on the premise that you should be able to decid
 _, err := d.SomeAction()
 switch err.(type) {
 case goselenium.CommunicationError:
-    fmt.Println("A communication error with the Selenium API occurred!")
+    // Identify the status and message. 
+    comErr := goselenium.CommunicationError(err)
+    fmt.Println("A communication error with the Selenium API occurred! Message: " + comErr.Message)
 case goselenium.UnmarshallingError:
     fmt.Println("A JSON unmarshalling error occurred!")
 case goselenium.MarshallingError:
