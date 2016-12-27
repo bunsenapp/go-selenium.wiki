@@ -8,7 +8,7 @@
 
 [Licensing](https://github.com/BunsenApp/go-selenium/blob/master/LICENSE)
 
-# Sessions
+# Session
 
 [Creating a session](https://github.com/BunsenApp/go-selenium/wiki/Creating-a-session)
 
@@ -17,3 +17,5 @@
 [Getting a session's state](https://github.com/BunsenApp/go-selenium/wiki/Getting-a-session's-state)
 
 [Setting a session's timeout](https://github.com/BunsenApp/go-selenium/wiki/Setting-a-session's-timeout)
+
+# Navigating
