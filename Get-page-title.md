@@ -2,11 +2,4 @@ To get the page title call the below method. As ever, if you call this without a
 
 `resp, err := driver.Title()`
 
-if this call succeeds, resp will be of type `TitleResponse`
-
-```
-type TitleResponse struct {
-    State string
-    Title string
-}
-```
+if this call succeeds, resp will be of the following type: https://godoc.org/github.com/BunsenApp/go-selenium#TitleResponse
