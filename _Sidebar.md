@@ -13,3 +13,5 @@
 [Creating a session](https://github.com/BunsenApp/go-selenium/wiki/Creating-a-session)
 
 [Delete a session](https://github.com/BunsenApp/go-selenium/wiki/Deleting-a-session)
+
+[Getting a session's state](https://github.com/BunsenApp/go-selenium/wiki/Getting-a-session's-state)
