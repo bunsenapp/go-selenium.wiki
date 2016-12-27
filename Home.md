@@ -25,3 +25,5 @@ This Wiki is also in an alpha state, meaning it may not contain the most up to d
 * [Go forwards](https://github.com/BunsenApp/go-selenium/wiki/Go-forwards)
 
 * [Refresh](https://github.com/BunsenApp/go-selenium/wiki/Refresh)
+
+* [Get page title](https://github.com/BunsenApp/go-selenium/wiki/Get-page-title)
