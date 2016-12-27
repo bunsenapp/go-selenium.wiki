@@ -13,3 +13,7 @@ This Wiki is also in an alpha state, meaning it may not contain the most up to d
 * [Getting a session's state](https://github.com/BunsenApp/go-selenium/wiki/Getting-a-session's-state)
 
 * [Setting a session's timeout](https://github.com/BunsenApp/go-selenium/wiki/Setting-a-session's-timeout)
+
+**Navigating**
+
+* [Visiting a URL](https://github.com/BunsenApp/go-selenium/wiki/Visiting-a-URL)
