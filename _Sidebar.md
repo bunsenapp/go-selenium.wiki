@@ -19,3 +19,5 @@
 [Setting a session's timeout](https://github.com/BunsenApp/go-selenium/wiki/Setting-a-session's-timeout)
 
 # Navigating
+
+[Visiting a URL](https://github.com/BunsenApp/go-selenium/wiki/Visiting-a-URL)
