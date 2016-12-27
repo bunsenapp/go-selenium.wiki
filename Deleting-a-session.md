@@ -2,11 +2,4 @@ To delete a session, call the below method. You will need an active session asso
 
 `resp, err := driver.DeleteSession()`
 
-This call will yield the following struct
-
-```
-type DeleteSessionResponse struct {
-    State     string
-    SessionID string
-}
-```
+This call will yield the following struct: https://godoc.org/github.com/BunsenApp/go-selenium#DeleteSessionResponse
