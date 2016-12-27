@@ -7,3 +7,5 @@ This Wiki is also in an alpha state, meaning it may not contain the most up to d
 **Sessions**
 
 * [Creating a session](https://github.com/BunsenApp/go-selenium/wiki/Creating-a-session)
+
+* [Deleting a session](https://github.com/BunsenApp/go-selenium/wiki/Deleting-a-session)
