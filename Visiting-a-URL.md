@@ -4,10 +4,4 @@ In order to visit a URL, you need to call the below method with a standard HTTP/
 resp, err := driver.Go("https://www.google.com")
 ```
 
-The following struct will be returned from this call:
-
-```
-type GoResponse struct {
-    State string
-}
-```
+The following struct will be returned from this call: https://godoc.org/github.com/BunsenApp/go-selenium#GoResponse
