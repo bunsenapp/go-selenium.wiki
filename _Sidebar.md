@@ -31,3 +31,7 @@
 [Refresh](https://github.com/BunsenApp/go-selenium/wiki/Refresh)
 
 [Get page title](https://github.com/BunsenApp/go-selenium/wiki/Get-page-title)
+
+# Commands
+
+[Get current window handle](https://github.com/bunsenapp/go-selenium/wiki/Get-current-window-handle)
