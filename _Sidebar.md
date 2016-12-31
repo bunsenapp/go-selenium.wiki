@@ -35,3 +35,5 @@
 # Commands
 
 [Get current window handle](https://github.com/bunsenapp/go-selenium/wiki/Get-current-window-handle)
+
+[Close current active window](https://github.com/bunsenapp/go-selenium/wiki/Close-current-active-window)
